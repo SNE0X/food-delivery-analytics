@@ -144,16 +144,16 @@ An interactive four-page dashboard (`food_delivery_powerbi.pbix`) was built in P
 
 
 ### 1. Business Overview
-![Business Overview](Screenshots/business-overview.png)
+![Business Overview](screenshots/business-overview.png)
 
 ### 2. Restaurant & Menu Performance
-![Restaurant & Menu Performance](Screenshots/restaurant-menu-performance.png)
+![Restaurant & Menu Performance](screenshots/restaurant-menu-performance.png)
 
 ### 3. Delivery & Operations
-![Delivery & Operations](Screenshots/delivery-operations.png)
+![Delivery & Operations](screenshots/delivery-operations.png)
 
 ### 4. Customer Behavior & Retention
-![Customer Behavior & Retention](Screenshots/customer-behavior-retention.png)
+![Customer Behavior & Retention](screenshots/customer-behavior-retention.png)
 
 ## Project Folder Structure
 
@@ -165,11 +165,11 @@ food-delivery-analytics-project/
 │   └── insights_and_recommendations.md
 ├── POWER BI/
 │   └── food_delivery_powerbi.pbix
-├── Screenshots/
-│   ├── Business Overview.png
-│   ├── Restaurant & Menu Performance.png
-│   ├── Delivery & Operations.png
-│   └── Customer Behavior & Retention.png
+├── screenshots/
+│   ├── business-overview.png
+│   ├── restaurant-menu-performance.png
+│   ├── delivery-operations.png
+│   └── customer-behavior-retention.png
 ├── SQL/
 │   └── foodpanda_analysis.sql
 │
